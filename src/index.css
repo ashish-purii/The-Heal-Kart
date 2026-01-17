@@ -1,0 +1,20 @@
+/* Custom styles for The Heal Kart */
+body {
+  background-color: #f8f9fa;
+  /* Light gray background */
+}
+
+.navbar-custom {
+  background-color: #fff;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.text-primary-custom {
+  color: #28a745;
+  /* Bootstrap success green or custom green */
+}
+
+/* Ensure padding for fixed navbar */
+body {
+  padding-top: 70px;
+}
